@@ -29,7 +29,7 @@ El personaje por fin consigue salir de la cueva, y encuentra a un amigo suyo de 
 
 # BATALLA FINAL
 De pronto, se empieza a notar un cambio de clima y agrietamiento del suelo. Se trata de BUTRUL, y el personaje debe derrotarlo como desafío final para terminar el videojuego.
-El funcionamiento del combate es sencillo, se realizará por turnos y cada uno de los adversarios contará con 4 movimientos (_ En caso de nuestro personaje, contará con la bomba de clorobenceno y los rayos UV, ambos obtenidos durante la historia, con una opción de pedrada, como ataque básico, y una de cura para restaurar vida_). Ambos cuentan con 200 puntos de vida, y cada movimiento infringirá un daño diferente (o salud en caso de la cura). En caso de derrotarlo, se terminará el juego incluyendo los datos de la partida en el fichero de _Topjugadores.txt_.
+El funcionamiento del combate es sencillo, se realizará por turnos y cada uno de los adversarios contará con 4 movimientos (_En caso de nuestro personaje, contará con la bomba de clorobenceno y los rayos UV, ambos obtenidos durante la historia, con una opción de pedrada, como ataque básico, y una de cura para restaurar vida_). Ambos cuentan con 200 puntos de vida, y cada movimiento infringirá un daño diferente (o salud en caso de la cura). En caso de derrotarlo, se terminará el juego incluyendo los datos de la partida en el fichero de _Topjugadores.txt_.
 
 ![image](https://user-images.githubusercontent.com/80398914/170689172-e073df68-d358-47ec-84cb-575b5dbe69b1.png)
 
